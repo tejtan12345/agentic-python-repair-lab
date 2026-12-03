@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.env
+*.gguf
+*.onnx
+quixbugs_cache/
